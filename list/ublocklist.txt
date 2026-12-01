@@ -2,8 +2,8 @@
 # Title: ublocklist combined list
 # Homepage: https://github.com/zekxtreme/ublocklist
 # Description: My personal filters of ublocklist
-# Version: 2026-11-30 05:36:30
-# Total count: 8799
+# Version: 2026-12-01 13:32:49
+# Total count: 8794
 
 *://*.001553.cn/*
 *://*.003zuqiu.com/*
@@ -2474,7 +2474,6 @@
 *://*.edianyun.com/*
 *://*.editcode.net/*
 *://*.edithllp.cn/*
-*://*.edition-eltern.com/*
 *://*.edkdq3q.cn/*
 *://*.edoghaitao.com/*
 *://*.eds555.com/*
@@ -8332,7 +8331,6 @@
 *://www.163.com/dy/article/*
 *://www.1984w.com/*
 *://www.1itao.com/*
-*://www.218900.com/*
 *://www.21ic.com/*
 *://www.2265.com/*
 *://www.23cpc.com/*
@@ -8459,7 +8457,6 @@
 *://www.easyhaitao.com/*
 *://www.ecig100.com/*
 *://www.edureka.co/*
-*://www.eeq8.com/*
 *://www.ejdz.cn/*
 *://www.enjing.com/*
 *://www.essayzhidao.com/*
@@ -8550,7 +8547,6 @@
 *://www.lovediscountvouchers.co.uk/*
 *://www.lunwentop.net/*
 *://www.lxws.net/*
-*://www.lzbxgmjj.com/*
 *://www.macaodaily.com/*
 *://www.mail-qq.com/*
 *://www.maill.com.cn/*
@@ -8559,7 +8555,6 @@
 *://www.miliol.org/*
 *://www.mintcx.com/*
 *://www.mlook.mobi/*
-*://www.mofish.work/*
 *://www.mscto.com/*
 *://www.muzijie.com/*
 *://www.mxj.com.cn/*
