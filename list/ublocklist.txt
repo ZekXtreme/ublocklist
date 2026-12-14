@@ -2,7 +2,7 @@
 # Title: ublocklist combined list
 # Homepage: https://github.com/zekxtreme/ublocklist
 # Description: My personal filters of ublocklist
-# Version: 2026-12-13 11:06:52
+# Version: 2026-12-14 11:54:15
 # Total count: 8790
 
 *://*.001553.cn/*
