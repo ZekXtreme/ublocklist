@@ -2,8 +2,8 @@
 # Title: ublocklist combined list
 # Homepage: https://github.com/zekxtreme/ublocklist
 # Description: My personal filters of ublocklist
-# Version: 2026-12-14 11:54:15
-# Total count: 8790
+# Version: 2026-12-15 17:53:14
+# Total count: 8784
 
 *://*.001553.cn/*
 *://*.003zuqiu.com/*
@@ -1015,7 +1015,6 @@
 *://*.91bigman.com/*
 *://*.91fangpian.com/*
 *://*.91tgo.com/*
-*://*.91wuxi.com/*
 *://*.91zhushan.com/*
 *://*.925u.cn/*
 *://*.927km.com/*
@@ -2247,7 +2246,6 @@
 *://*.dealproduct.cn/*
 *://*.debian8.com/*
 *://*.decouhome.com/*
-*://*.dedeapps.com/*
 *://*.dedexiche.com/*
 *://*.defelsko.net.cn/*
 *://*.defkey.com/*
@@ -3087,7 +3085,6 @@
 *://*.gumtdi3.cn/*
 *://*.guochangxi.com/*
 *://*.guoguofarm.cn/*
-*://*.guoguofen.com/*
 *://*.guojinds.com/*
 *://*.guoleke.com/*
 *://*.guomomo.com/*
@@ -8355,7 +8352,6 @@
 *://www.7sebook.com/*
 *://www.800400.net/*
 *://www.809505.com/*
-*://www.80caijing.com/*
 *://www.8682.cc/*
 *://www.912688.com/*
 *://www.92aliyun.com/*
@@ -8574,7 +8570,6 @@
 *://www.padh.net/*
 *://www.paloma.cn/*
 *://www.pantianxia.com/*
-*://www.pck777.com/*
 *://www.pconline.com.cn/3g/*
 *://www.pconline.com.cn/other_pic*
 *://www.pcpc.me/*
@@ -8692,7 +8687,6 @@
 *://www.xinnet.com/xinzhi/*
 *://www.xiqb.com/*
 *://www.xitongcheng.com/*
-*://www.xpj665577.com/*
 *://www.xsjphoto.com/*
 *://www.xspdf.com/*
 *://www.xz7.com/*
