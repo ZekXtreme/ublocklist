@@ -2,8 +2,8 @@
 # Title: ublocklist combined list
 # Homepage: https://github.com/zekxtreme/ublocklist
 # Description: My personal filters of ublocklist
-# Version: 2026-12-28 04:12:11
-# Total count: 8775
+# Version: 2026-12-29 05:31:23
+# Total count: 8772
 
 *://*.001553.cn/*
 *://*.003zuqiu.com/*
@@ -3410,7 +3410,6 @@
 *://*.hqh6d4m.cn/*
 *://*.hqshenghuo.com/*
 *://*.hqtqp.com/*
-*://*.hqyman.cn/*
 *://*.hr65.cn/*
 *://*.hrb333.com/*
 *://*.hrblongtai.com/*
@@ -5544,7 +5543,6 @@
 *://*.quiet-city.buzz/*
 *://*.quinsaatbookeepingandtax.buzz/*
 *://*.qumiaodong.com/*
-*://*.qunkong.com.cn/*
 *://*.quwjjlj.cn/*
 *://*.quyn95.com/*
 *://*.qvzx.cc/*
@@ -6104,7 +6102,6 @@
 *://*.sqlite.in/*
 *://*.sqn8.cn/*
 *://*.sqp.buzz/*
-*://*.squadguide.net/*
 *://*.sr0csj.cn/*
 *://*.sr0lsgr.cn/*
 *://*.sr1490.com/*
